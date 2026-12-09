@@ -1,0 +1,21 @@
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: "7 */6 * * *" # 6시간마다
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://darknightson.github.io/feed.xml"
+          max_post_count: 5
+          commit_message: "Update latest blog posts"
