@@ -76,21 +76,3 @@ public class Darknightson {
 ➡️ [블로그에서 더 보기](https://darknightson.github.io)
 
 ---
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=darknightson&hide_border=true&background=0B1026&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5EEAD4&sideLabels=C4B5FD&dates=94A3B8&stroke=3B2A7A&locale=ko" alt="streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darknightson/darknightson/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/darknightson/darknightson/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/darknightson/darknightson/output/github-snake.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,45:3b2a7a,100:0b1026&height=120&section=footer" alt="footer" />
-</p>
