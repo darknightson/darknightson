@@ -66,8 +66,8 @@ public class Darknightson {
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [[7단계] Claude Code GitHub Actions — PR 자동 리뷰 & CI/CD 완전 가이드](https://darknightson.github.io/posts/claude-code-github-actions/)
-- [[6단계] Claude Code Skills & Hooks — 나만의 자동화 완전 가이드](https://darknightson.github.io/posts/claude-code-skills-and-hooks/)
+- [[7단계] Claude Code GitHub Actions — PR 자동 리뷰 &amp; CI/CD 완전 가이드](https://darknightson.github.io/posts/claude-code-github-actions/)
+- [[6단계] Claude Code Skills &amp; Hooks — 나만의 자동화 완전 가이드](https://darknightson.github.io/posts/claude-code-skills-and-hooks/)
 - [[5단계] Claude Code MCP — 외부 도구 연결 완전 가이드](https://darknightson.github.io/posts/claude-code-mcp/)
 - [[4단계] Claude Code 베스트 프랙티스 — 효과적인 활용법과 워크플로우](https://darknightson.github.io/posts/claude-code-best-practices/)
 - [Claude Code 설치부터 모델 선택까지 완벽 가이드](https://darknightson.github.io/posts/claude-code-install-and-model-selection/)
