@@ -66,11 +66,11 @@ public class Darknightson {
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [[GCP Compute Engine 4] VM 고가용성과 장애 대응](https://darknightson.github.io/posts/gcp-compute-engine-high-availability/)
-- [[GCP Compute Engine 3] Instance Template·MIG·Autoscaling](https://darknightson.github.io/posts/gcp-compute-engine-instance-template-mig-autoscaling/)
-- [[GCP Compute Engine 2] 디스크와 백업 — PD·Hyperdisk·Local SSD·Snapshot·Image](https://darknightson.github.io/posts/gcp-compute-engine-disk-and-backup/)
-- [[GCP Compute Engine 1] VM 기본 개념 — Region·Machine Type·Boot Disk](https://darknightson.github.io/posts/gcp-compute-engine-vm-basics/)
-- [[7단계] Claude Code GitHub Actions — PR 자동 리뷰 &amp; CI/CD 완전 가이드](https://darknightson.github.io/posts/claude-code-github-actions/)
+- [[GCP GKE 10] Terraform + GKE 실무 프로젝트](https://darknightson.github.io/posts/gcp-gke-terraform-project/)
+- [[GCP GKE 09] 배치와 스토리지](https://darknightson.github.io/posts/gcp-gke-batch-and-storage/)
+- [[GCP GKE 08] 장애 대응 및 운영](https://darknightson.github.io/posts/gcp-gke-operations/)
+- [[GCP GKE 07] 보안과 접근 제어](https://darknightson.github.io/posts/gcp-gke-security/)
+- [[GCP GKE 06] 설정과 인증](https://darknightson.github.io/posts/gcp-gke-config-and-auth/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [블로그에서 더 보기](https://darknightson.github.io)
