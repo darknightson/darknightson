@@ -2,10 +2,6 @@
     <img src="https://darknightson.github.io/assets/img/profile/header.svg" width="100%" alt="별이 반짝이는 설산의 새벽, 순록과 여행자" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=620 alt="typing" />
-</p>
-
 ---
 
 ### 👨‍💻 About Me
