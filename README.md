@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1026,55:3b2a7a,100:22d3ee&height=230&section=header&text=darknightson&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=%EC%9E%90%EC%9C%A0%EB%A5%BC%20%EA%BF%88%EA%BE%B8%EB%8A%94%20%EB%B0%B1%EC%97%94%EB%93%9C%20%EA%B0%9C%EB%B0%9C%EC%9E%90&descSize=20&descAlignY=60&animation=fadeIn" alt="header" />
+    <img src="https://darknightson.github.io/assets/img/profile/header.svg" width="100%" alt="별이 반짝이는 설산의 새벽, 순록과 여행자" />
 </p>
 
 <p align="center">
