@@ -6,11 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=620&lines=%3E_+Backend+Developer;Java+%C2%B7+Spring+Boot+%C2%B7+JPA;Cloud+%C2%B7+GCP+%C2%B7+Docker;Building+with+Claude+Code;%EA%B3%B5%EB%B6%80%ED%95%9C+%EA%B2%83%EC%9D%84+%EA%B8%B0%EB%A1%9D%ED%95%A9%EB%8B%88%EB%8B%A4" alt="typing" />
 </p>
 
-<p align="center">
-  <a href="https://darknightson.github.io"><img src="https://img.shields.io/badge/Blog-darknightson.github.io-3b2a7a?style=flat-square&logo=jekyll&logoColor=white" alt="blog" /></a>
-  <img src="https://komarev.com/ghpvc/?username=darknightson&style=flat-square&color=22d3ee&label=Profile+views" alt="profile views" />
-</p>
-
 ---
 
 ### 👨‍💻 About Me
